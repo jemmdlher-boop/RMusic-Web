@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.tv{position:absolute;left:250px;top:150px;width:820px;height:470px;border-radius:26px;background:#0a0812;border:10px solid #17131f;box-shadow:0 60px 120px -30px rgba(0,0,0,.9),0 0 120px -20px rgba(255,43,214,.45);overflow:hidden}
+.screen{position:absolute;inset:0;background:radial-gradient(80% 90% at 30% 50%,#3a1660,#0d0a1a 70%)}
+.screen .art{position:absolute;left:60px;top:80px;width:290px;height:290px;border-radius:30px;background:conic-gradient(from 90deg,#ff5a3c,#ff2bd6,#19d9ff,#ff5a3c);box-shadow:0 30px 70px -10px rgba(255,43,214,.6)}
+.screen .art::after{content:"";position:absolute;inset:0;border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.3),transparent 50%)}
+.info{position:absolute;left:400px;top:120px;width:360px}
+.info .t{font-size:44px;font-weight:800;letter-spacing:-.02em}
+.info .s{font-size:24px;opacity:.7;margin-top:6px}
+.prog{margin-top:60px;height:8px;border-radius:9px;background:rgba(255,255,255,.15)}
+.prog span{display:block;height:100%;width:45%;border-radius:9px}
+.stand{position:absolute;left:560px;top:620px;width:200px;height:14px;border-radius:9px;background:#17131f}
+.phone{position:absolute;left:880px;top:430px;width:200px;height:400px;border-radius:40px;background:#0b0912;border:8px solid #1d1828;box-shadow:0 40px 80px -20px rgba(0,0,0,.9),0 0 60px -10px rgba(25,217,255,.5);overflow:hidden;transform:rotate(8deg)}
+.phone .in{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 30%,#1b3a5c,#0b0912 75%)}
+.phone .mini{position:absolute;left:24px;top:60px;width:136px;height:136px;border-radius:22px;background:conic-gradient(from 90deg,#ff5a3c,#ff2bd6,#19d9ff,#ff5a3c)}
+.phone .btn{position:absolute;left:58px;top:260px;width:68px;height:68px;border-radius:50%;display:grid;place-items:center}
+.waves{position:absolute;left:820px;top:360px}
+.floor{position:absolute;left:0;right:0;bottom:0;height:230px;background:linear-gradient(180deg,transparent,rgba(255,43,214,.12))}
+</style></head><body><div class="stage">
+<div class="haze" style="width:800px;height:600px;left:200px;top:80px;background:#FF2BD6;opacity:.25"></div>
+<div class="haze" style="width:500px;height:500px;right:-100px;bottom:-120px;background:#19D9FF;opacity:.25"></div>
+<div class="floor"></div>
+<div class="tv"><div class="screen"><div class="art"></div>
+  <div class="info"><div class="t">Noches de neón</div><div class="s">Reproduciendo en la sala</div><div class="prog"><span class="grad"></span></div></div>
+</div></div>
+<div class="stand"></div>
+<svg class="waves" width="140" height="140" viewBox="0 0 140 140" fill="none" stroke-linecap="round">
+  <path d="M30 110 A60 60 0 0 1 90 50" stroke="#19D9FF" stroke-width="7" opacity=".95"/>
+  <path d="M20 85 A40 40 0 0 1 65 40" stroke="#FF5A3C" stroke-width="7" opacity=".75" transform="translate(30 30)"/>
+  <path d="M55 120 A85 85 0 0 1 120 30" stroke="#FF2BD6" stroke-width="6" opacity=".5"/>
+</svg>
+<div class="phone"><div class="in"><div class="mini"></div><div class="btn grad"><svg width="30" height="30" viewBox="0 0 24 24" fill="#08060f"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></div></div></div>
+<div class="vig"></div><div class="grain"></div>
+</div></body></html>

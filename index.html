@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07060c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>RMusic — Reproductor de música para Android</title>
+<meta name="description" content="RMusic: tu biblioteca local y un catálogo en línea en un reproductor oscuro y fluido. Letras sincronizadas, descargas y RMusic Connect para Roku. Descarga gratis la APK.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RMusic — Reproductor de música para Android">
+<meta property="og:description" content="Biblioteca local, catálogo en línea, letras sincronizadas y RMusic Connect. Descarga directa de la APK.">
+<meta property="og:image" content="https://jemmdlher-boop.github.io/RMusic-Web/img/og.jpg">
+<meta property="og:url" content="https://jemmdlher-boop.github.io/RMusic-Web/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="./"><img src="img/rmusic.svg" alt="" width="34" height="34">RMusic</a>
+    <nav class="nav" aria-label="Principal">
+      <a class="hide-sm" href="#funciones">Funciones</a>
+      <a class="hide-sm" href="#instalar">Instalar</a>
+      <a class="hide-sm" href="#preguntas">Preguntas</a>
+      <a class="btn primary small" href="#descargar">Descargar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="t-hero">
+    <div class="hero-bg" aria-hidden="true">
+      <picture>
+        <source srcset="img/hero.webp" type="image/webp">
+        <img src="img/hero.jpg" alt="" width="2400" height="1500" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow reveal">Reproductor de música para Android · Gratis</p>
+        <h1 class="reveal" id="t-hero">Tu música,<br><span class="grad-text">en primer plano.</span></h1>
+        <p class="lead reveal">RMusic une tu biblioteca local y un catálogo en línea en un reproductor oscuro, fluido y hecho a medida. Sin anuncios y sin cuentas.</p>
+        <div class="hero-actions reveal">
+          <a class="btn primary big js-apk" href="https://github.com/jemmdlher-boop/RMusic-Web/releases/latest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Descargar APK
+          </a>
+          <a class="btn big" href="#funciones">Ver funciones</a>
+        </div>
+        <p class="hero-meta js-meta" aria-live="polite">Android 8.0 o superior</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="funciones" aria-labelledby="t-funciones">
+    <div class="wrap">
+      <p class="eyebrow reveal">Funciones</p>
+      <h2 class="reveal" id="t-funciones">Todo lo que esperas,<br>nada que estorbe.</h2>
+
+      <article class="show reveal">
+        <div class="show-media"><picture><source srcset="img/biblioteca.webp" type="image/webp"><img src="img/biblioteca.jpg" alt="Ilustración: cuadrícula de portadas de álbumes con un reproductor flotante de RMusic" width="1200" height="900" loading="lazy" decoding="async"></picture></div>
+        <div>
+          <h3 class="h2like">Tu biblioteca, viva</h3>
+          <p>Canciones, álbumes, playlists y favoritos del teléfono, con portadas y una interfaz que toma el color de lo que suena.</p>
+          <ul>
+            <li>Catálogo en línea con tendencias, artistas y álbumes.</li>
+            <li>Búsqueda por categorías y reproducción al instante.</li>
+            <li>Descargas en Opus o AAC con etiquetas y portada.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="show reveal">
+        <div class="show-media"><picture><source srcset="img/letras.webp" type="image/webp"><img src="img/letras.jpg" alt="Ilustración: letra sincronizada resaltando la línea que suena" width="1200" height="900" loading="lazy" decoding="async"></picture></div>
+        <div>
+          <h3 class="h2like">Letras al ritmo</h3>
+          <p>RMusic busca automáticamente letras sincronizadas y resalta cada línea mientras suena. Se guardan para escucharlas sin conexión.</p>
+          <ul>
+            <li>Prioriza versiones con tiempos exactos.</li>
+            <li>Comprueba título, artista y duración.</li>
+            <li>Widget de letras en la pantalla de inicio.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="show reveal">
+        <div class="show-media"><picture><source srcset="img/connect.webp" type="image/webp"><img src="img/connect.jpg" alt="Ilustración: un teléfono enviando la canción a un televisor" width="1200" height="900" loading="lazy" decoding="async"></picture></div>
+        <div>
+          <h3 class="h2like">RMusic Connect</h3>
+          <p>Envía la música a tu televisor Roku en la misma Wi-Fi y contrólala desde el teléfono: canción, posición y controles van sincronizados.</p>
+          <ul>
+            <li>Detecta los televisores automáticamente.</li>
+            <li>Canal de RMusic para Roku incluido en el proyecto.</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="features">
+        <article class="card feature reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span><h3>Cola de descargas</h3><p>Persistente, con reintento, cancelación y opción de solo Wi-Fi.</p></article>
+        <article class="card feature reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span><h3>Widgets</h3><p>Reproducción, portada y letras directamente en tu pantalla de inicio.</p></article>
+        <article class="card feature reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span><h3>Fluidez a 90/120 Hz</h3><p>Animaciones suaves donde el teléfono lo permite y transiciones de portada compartida.</p></article>
+        <article class="card feature reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Temporizador</h3><p>Apagado automático de 15 a 90 minutos desde el reproductor.</p></article>
+        <article class="card feature reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><h3>Actualizaciones verificadas</h3><p>La app avisa de cada versión nueva y comprueba su huella y su firma antes de instalarla.</p></article>
+        <article class="card feature reveal"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/><circle cx="12" cy="12" r="9"/></svg></span><h3>Sin cuentas</h3><p>Todo se guarda en tu teléfono. No necesitas registrarte.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="descargar" aria-labelledby="t-descargar">
+    <div class="wrap">
+      <p class="eyebrow reveal">Descargar</p>
+      <h2 class="reveal" id="t-descargar">Última versión</h2>
+      <div class="download reveal">
+        <div class="card">
+          <dl class="stats">
+            <div class="stat"><dt>Versión</dt><dd class="js-version">—</dd></div>
+            <div class="stat"><dt>Tamaño</dt><dd class="js-size">—</dd></div>
+            <div class="stat"><dt>Publicada</dt><dd class="js-date">—</dd></div>
+            <div class="stat"><dt>Requiere</dt><dd>Android 8.0 o superior</dd></div>
+          </dl>
+          <a class="btn primary big js-apk" href="https://github.com/jemmdlher-boop/RMusic-Web/releases/latest">Descargar APK</a>
+        </div>
+        <div class="card">
+          <h3>Novedades</h3>
+          <div class="notes js-notes">Cargando…</div>
+          <p class="mono js-sha"></p>
+          <p class="hint">Versiones anteriores en <a href="https://github.com/jemmdlher-boop/RMusic-Web/releases">GitHub Releases</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="instalar" aria-labelledby="t-instalar">
+    <div class="wrap">
+      <p class="eyebrow reveal">Instalar</p>
+      <h2 class="reveal" id="t-instalar">Tres pasos</h2>
+      <ol class="steps">
+        <li class="card reveal"><h3>Descarga</h3><p>Pulsa «Descargar APK» desde el navegador de tu teléfono.</p></li>
+        <li class="card reveal"><h3>Permite la instalación</h3><p>Abre el archivo. Si Android lo pide, permite a tu navegador «Instalar apps desconocidas». Puedes quitar el permiso después.</p></li>
+        <li class="card reveal"><h3>Listo</h3><p>Abre RMusic. Las próximas versiones te llegarán con un aviso dentro de la app.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="preguntas" aria-labelledby="t-preguntas">
+    <div class="wrap">
+      <p class="eyebrow reveal">Preguntas</p>
+      <h2 class="reveal" id="t-preguntas">Preguntas frecuentes</h2>
+      <div class="faq">
+        <details class="card reveal"><summary>¿Es gratis?</summary><p>Sí. RMusic es gratis y no tiene anuncios.</p></details>
+        <details class="card reveal"><summary>¿Por qué no está en Google Play?</summary><p>Se distribuye directamente desde aquí. Por eso Android pide permitir «Instalar apps desconocidas» la primera vez.</p></details>
+        <details class="card reveal"><summary>¿Cómo sé que el archivo es auténtico?</summary><p>Cada versión publica su huella SHA-256 en esta página. Al actualizar desde la app, RMusic comprueba esa huella y que la firma coincida con la de la versión instalada antes de instalar.</p></details>
+        <details class="card reveal"><summary>¿Cómo se actualiza?</summary><p>Al abrirse, la app consulta si hay versión nueva y muestra un aviso con las novedades y los botones «Actualizar» y «Recordar más tarde».</p></details>
+        <details class="card reveal"><summary>Ya tengo una versión de prueba y no se actualiza</summary><p>Si la instalaste desde Android Studio, tiene otra firma. Desinstálala una vez e instala esta versión; tus canciones en Música/RMusic se conservan.</p></details>
+        <details class="card reveal"><summary>¿Necesito Internet?</summary><p>Tu biblioteca local y las letras guardadas funcionan sin conexión. El catálogo en línea y la reproducción en línea necesitan Internet.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-cta">
+    <div class="wrap">
+      <div class="card cta reveal">
+        <h2 id="t-cta">¿Listo para escuchar?</h2>
+        <p class="lead">Descarga RMusic y lleva tu música a otro nivel. ¿Ideas o fallos? <a href="https://github.com/jemmdlher-boop/RMusic-Web/issues">Cuéntanos en GitHub</a>.</p>
+        <a class="btn primary big js-apk" href="https://github.com/jemmdlher-boop/RMusic-Web/releases/latest">Descargar APK</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> RMusic</span>
+    <span><a href="https://github.com/jemmdlher-boop/RMusic">Código fuente</a> · <a href="https://github.com/jemmdlher-boop/RMusic-Web/releases">Todas las versiones</a></span>
+  </div>
+</footer>
+</body>
+</html>

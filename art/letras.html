@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.blur{position:absolute;inset:-60px;background:conic-gradient(from 200deg at 60% 40%,#19d9ff,#ff2bd6,#ff5a3c,#2a1248,#19d9ff);filter:blur(120px);opacity:.45}
+.lines{position:absolute;left:150px;top:130px;width:900px}
+.l{font-size:54px;font-weight:750;letter-spacing:-.02em;line-height:1.25;margin:22px 0;color:rgba(255,255,255,.28)}
+.l.past{color:rgba(255,255,255,.5);filter:blur(1px)}
+.l.now{font-size:76px;color:#fff;text-shadow:0 0 40px rgba(255,43,214,.55)}
+.l.now .hl{background:linear-gradient(115deg,#19D9FF,#FF5A3C 52%,#FF2BD6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.l.next{filter:blur(1.5px)}
+.chip{position:absolute;right:90px;bottom:80px;display:flex;gap:16px;align-items:center;padding:18px 26px;border-radius:999px;font-size:26px;font-weight:650}
+.dot{width:14px;height:14px;border-radius:50%;background:#19d9ff;box-shadow:0 0 18px #19d9ff}
+.time{position:absolute;left:150px;bottom:90px;font:600 24px ui-monospace,Consolas,monospace;opacity:.6}
+</style></head><body><div class="stage">
+<div class="blur"></div>
+<div class="lines">
+  <div class="l past">La ciudad apaga sus luces</div>
+  <div class="l past">y el ritmo sigue en mi voz</div>
+  <div class="l now"><span class="hl">cada nota encuentra</span> su lugar</div>
+  <div class="l next">cuando suena esta canción</div>
+  <div class="l next" style="opacity:.6">bajo un cielo de color</div>
+</div>
+<div class="time">01:42 ▸ 03:58</div>
+<div class="chip glass"><span class="dot"></span>Letra sincronizada · sin conexión</div>
+<div class="vig"></div><div class="grain"></div>
+</div></body></html>

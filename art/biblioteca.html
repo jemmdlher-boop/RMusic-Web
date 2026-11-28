@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.grid{position:absolute;left:50%;top:50%;width:1500px;transform:translate(-50%,-50%) perspective(1400px) rotateX(48deg) rotateZ(-28deg);display:grid;grid-template-columns:repeat(7,190px);gap:26px}
+.tile{width:190px;height:190px;border-radius:26px;position:relative;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.9)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.28),transparent 45%)}
+.c1{background:radial-gradient(circle at 30% 30%,#19D9FF,#0b3a66 70%)}
+.c2{background:radial-gradient(circle at 70% 20%,#FF5A3C,#4a0f2a 75%)}
+.c3{background:radial-gradient(circle at 40% 70%,#FF2BD6,#2b0a3d 70%)}
+.c4{background:linear-gradient(135deg,#19D9FF,#FF2BD6)}
+.c5{background:conic-gradient(from 90deg at 50% 50%,#ff5a3c,#ff2bd6,#19d9ff,#ff5a3c)}
+.c6{background:radial-gradient(circle at 50% 50%,#ffd36b 0 14%,#ff5a3c 15% 40%,#2a0c26 41%)}
+.c7{background:linear-gradient(200deg,#2a1248,#19D9FF)}
+.c8{background:repeating-linear-gradient(135deg,#ff2bd6 0 18px,#7a1272 18px 36px)}
+.c9{background:radial-gradient(circle at 50% 120%,#19d9ff,#0c0a1c 70%)}
+.dim{opacity:.35}
+.card{position:absolute;left:320px;top:280px;width:560px;padding:34px;border-radius:34px}
+.row{display:flex;align-items:center;gap:22px}
+.cover{width:120px;height:120px;border-radius:24px}
+.t{font-size:40px;font-weight:750;letter-spacing:-.02em}
+.s{font-size:24px;opacity:.7;margin-top:4px}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.15);margin-top:34px;overflow:hidden}
+.bar span{display:block;height:100%;width:62%}
+.ctrl{display:flex;justify-content:center;gap:56px;margin-top:30px;align-items:center}
+.btn{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;box-shadow:0 18px 50px -10px rgba(255,43,214,.7)}
+</style></head><body><div class="stage">
+<div class="haze" style="width:700px;height:700px;left:-150px;top:-200px;background:#19D9FF;opacity:.22"></div>
+<div class="haze" style="width:700px;height:700px;right:-200px;bottom:-250px;background:#FF2BD6;opacity:.3"></div>
+<div class="grid">
+<div class="tile c1 dim"></div><div class="tile c3 dim"></div><div class="tile c5 dim"></div><div class="tile c2"></div><div class="tile c7 dim"></div><div class="tile c8 dim"></div><div class="tile c4 dim"></div>
+<div class="tile c6 dim"></div><div class="tile c2"></div><div class="tile c9"></div><div class="tile c4"></div><div class="tile c1"></div><div class="tile c3 dim"></div><div class="tile c5 dim"></div>
+<div class="tile c8"></div><div class="tile c4"></div><div class="tile c3"></div><div class="tile c6"></div><div class="tile c5"></div><div class="tile c7"></div><div class="tile c2 dim"></div>
+<div class="tile c9 dim"></div><div class="tile c5"></div><div class="tile c1"></div><div class="tile c7"></div><div class="tile c8"></div><div class="tile c6"></div><div class="tile c1 dim"></div>
+<div class="tile c3 dim"></div><div class="tile c7 dim"></div><div class="tile c2"></div><div class="tile c3"></div><div class="tile c9"></div><div class="tile c4 dim"></div><div class="tile c8 dim"></div>
+<div class="tile c4 dim"></div><div class="tile c6 dim"></div><div class="tile c8 dim"></div><div class="tile c5 dim"></div><div class="tile c1 dim"></div><div class="tile c2 dim"></div><div class="tile c9 dim"></div>
+</div>
+<div class="card glass">
+  <div class="row"><div class="cover c5"></div><div><div class="t">Noches de neón</div><div class="s">Tu biblioteca · 42 canciones</div></div></div>
+  <div class="bar"><span class="grad"></span></div>
+  <div class="ctrl">
+    <svg width="44" height="44" viewBox="0 0 24 24" fill="#fff" opacity=".85"><path d="M6 6h2v12H6zM9.5 12 18 6v12z"/></svg>
+    <div class="btn grad"><svg width="44" height="44" viewBox="0 0 24 24" fill="#08060f"><path d="M7 5v14l12-7z"/></svg></div>
+    <svg width="44" height="44" viewBox="0 0 24 24" fill="#fff" opacity=".85"><path d="M16 6h2v12h-2zM6 6l8.5 6L6 18z"/></svg>
+  </div>
+</div>
+<div class="vig"></div><div class="grain"></div>
+</div></body></html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" role="img" aria-label="RMusic">
+  <defs>
+    <radialGradient id="bg" cx="54" cy="50" r="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22123A"/><stop offset=".55" stop-color="#0B0814"/><stop offset="1" stop-color="#040407"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="80" y1="24" x2="28" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#19D9FF"/><stop offset=".5" stop-color="#FF5A3C"/><stop offset="1" stop-color="#FF2BD6"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="18" fill="url(#bg)"/>
+  <path d="M54,27a27,27 0,1 1,0 54a27,27 0,1 1,0 -54" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="5.5"/>
+  <path d="M54,27 A27,27 0,1 1,30.62 40.5" fill="none" stroke="url(#ring)" stroke-width="11" stroke-linecap="round" stroke-opacity=".18"/>
+  <path d="M54,27 A27,27 0,1 1,30.62 40.5" fill="none" stroke="url(#ring)" stroke-width="5.5" stroke-linecap="round"/>
+  <path transform="translate(-1.5 0)" fill="#fff" fill-rule="evenodd" d="M43,38 L43,70 L49.5,70 L49.5,57 L54,57 L60.5,70 L68,70 L60.6,55.6 C64.8,54 67,50.6 67,46.8 C67,41.4 62.8,38 56.6,38 Z M49.5,43.6 L56.2,43.6 C59,43.6 60.5,44.9 60.5,47.4 C60.5,49.9 59,51.4 56.2,51.4 L49.5,51.4 Z"/>
+  <circle cx="30.62" cy="40.5" r="7" fill="#FF2BD6" fill-opacity=".3"/>
+  <circle cx="30.62" cy="40.5" r="4.4" fill="#fff"/>
+</svg>
