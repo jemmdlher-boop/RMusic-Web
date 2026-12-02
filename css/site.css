@@ -106,9 +106,10 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.01em; }
 .btn svg { width: 20px; height: 20px; flex: none; }
 @media (max-width: 860px) {
   .hero { min-height: auto; padding: 48px 0 64px; }
-  .hero-bg img { object-position: 70% 30%; }
-  .hero-bg::after { background: linear-gradient(180deg, rgba(7,6,12,.35) 0%, rgba(7,6,12,.85) 55%, var(--ink) 100%); }
-  .hero-text { padding-top: 34vh; }
+  .hero-bg { bottom: auto; height: min(62vh, 520px); }
+  .hero-bg img { object-position: 64% 45%; }
+  .hero-bg::after { background: linear-gradient(180deg, rgba(7,6,12,.2) 0%, rgba(7,6,12,.1) 45%, var(--ink) 100%); }
+  .hero-text { padding-top: min(46vh, 400px); }
 }
 
 /* ---------- Escaparate ---------- */
