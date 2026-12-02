@@ -30,7 +30,9 @@ function setupMotion() {
   const onScroll = () => top.classList.toggle('scrolled', scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-  const items = $$('.reveal');
+  // La portada aparece siempre al cargar; el resto se anima al entrar en pantalla.
+  requestAnimationFrame(() => requestAnimationFrame(() => $$('.hero .reveal').forEach((i) => i.classList.add('in'))));
+  const items = document.querySelectorAll('.reveal:not(.hero .reveal)');
   if (!('IntersectionObserver' in window)) { items.forEach((i) => i.classList.add('in')); return; }
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) if (entry.isIntersecting) { entry.target.classList.add('in'); observer.unobserve(entry.target); }
