@@ -1,0 +1,12 @@
+{
+  "packageName": "com.rmusic.player",
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "notes": "• Motor de música propio: catálogo en línea sin servidores ni cuentas.\n• Aviso de actualización dentro de la app, con verificación de huella SHA-256 y firma.\n• Letras sincronizadas, descargas en Opus o AAC y RMusic Connect para Roku.",
+  "sizeBytes": 43160965,
+  "sha256": "9f0fd71b078eb25bb36bb4a32c6f4793e45715c2e9e1a51375c7b42c338ca48d",
+  "signerSha256": "14b9bf97cefe75f91d13c9d6ce13ec4614ebd20007d1e0fd2e9b47f884bf2904",
+  "minSdk": 26,
+  "publishedAt": "2026-12-02T16:26:58.247Z",
+  "apkUrl": "https://github.com/jemmdlher-boop/RMusic-Web/releases/download/v1.5.0/RMusic-1.5.0.apk"
+}
