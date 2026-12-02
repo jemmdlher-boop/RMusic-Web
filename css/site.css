@@ -94,6 +94,10 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.01em; }
 .hero-bg { position: absolute; inset: 0; z-index: -1; }
 .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 50%; transform: scale(1.06); animation: settle 2.4s var(--ease) forwards; }
 .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,6,12,.95) 0%, rgba(7,6,12,.72) 38%, rgba(7,6,12,.1) 70%), linear-gradient(0deg, var(--ink) 0%, transparent 30%); }
+@media (min-width: 861px) and (max-width: 1200px) {
+  .hero-bg img { object-position: 85% 50%; }
+  .hero-bg::after { background: linear-gradient(90deg, rgba(7,6,12,.96) 0%, rgba(7,6,12,.88) 50%, rgba(7,6,12,.35) 80%, rgba(7,6,12,.15) 100%), linear-gradient(0deg, var(--ink) 0%, transparent 30%); }
+}
 @keyframes settle { to { transform: scale(1); } }
 .hero-text { max-width: 620px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
