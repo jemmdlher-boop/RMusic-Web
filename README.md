@@ -1,8 +1,8 @@
 # RMusic · Sitio web
 
-Sitio público de [RMusic](https://github.com/jemmdlher-boop/RMusic) para Android: **https://jemmdlher-boop.github.io/RMusic-Web/**
+Sitio público de [RMusic](https://github.com/jemmdlher-boop/RMusic) para Android: **https://jemmdlher-boop.github.io/**
 
-Cualquiera puede descargar la APK, sin cuenta. Las APK se alojan en [GitHub Releases](https://github.com/jemmdlher-boop/RMusic-Web/releases) y el sitio en GitHub Pages. Es un sitio estático: HTML, CSS y JavaScript sin dependencias ni scripts externos.
+Cualquiera puede descargar la APK, sin cuenta. Las APK se alojan en [GitHub Releases](https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases) y el sitio en GitHub Pages. Es un sitio estático: HTML, CSS y JavaScript sin dependencias ni scripts externos.
 
 ## Cómo funciona
 

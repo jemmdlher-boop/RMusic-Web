@@ -9,10 +9,11 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { inspectApk } from './apk.js';
 
-const REPO = 'jemmdlher-boop/RMusic-Web';
+const REPO = 'jemmdlher-boop/jemmdlher-boop.github.io';
 const PACKAGE = 'com.rmusic.player';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const versionFile = path.join(root, 'version.json');
+const legacyDir = path.join(root, 'RMusic-Web');
 
 const [apkPath, notesArg = ''] = process.argv.slice(2);
 if (!apkPath || !fs.existsSync(apkPath)) {
@@ -62,7 +63,10 @@ const version = {
   apkUrl: `https://github.com/${REPO}/releases/download/${tag}/${assetName}`,
 };
 fs.writeFileSync(versionFile, JSON.stringify(version, null, 2) + '\n');
-git('add', 'version.json');
+// Las apps 1.5.0 y 1.6.0 consultan la dirección antigua (/RMusic-Web/version.json): se mantiene una copia.
+fs.mkdirSync(legacyDir, { recursive: true });
+fs.copyFileSync(versionFile, path.join(legacyDir, 'version.json'));
+git('add', 'version.json', 'RMusic-Web/version.json');
 git('commit', '-m', `Publicar RMusic ${info.versionName}`);
 git('push');
 console.log(`✔ Publicada. Descarga: ${version.apkUrl}`);
