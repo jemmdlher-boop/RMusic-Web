@@ -1,12 +1,12 @@
 {
   "packageName": "com.rmusic.player",
-  "versionCode": 8,
-  "versionName": "1.6.1",
-  "notes": "• Más pantalla para tu música: tras unos segundos sin tocar la pantalla, la barra inferior se oculta por completo y el mini reproductor baja a su lugar.\n• Cualquier toque o deslizamiento la trae de vuelta con su animación.\n• Las actualizaciones ahora se consultan en la nueva dirección del sitio: jemmdlher-boop.github.io/RMusic.",
-  "sizeBytes": 43196135,
-  "sha256": "f3f2e6f690f5e09f2e8bf03312a9f15865b320e0555ca3f62ee411195c43058d",
+  "versionCode": 9,
+  "versionName": "1.6.2",
+  "notes": "• Aviso de actualización más claro: «Actualizar» y «Recordar más tarde» van uno debajo del otro, a todo lo ancho, y se leen completos con cualquier tamaño de letra.\n• Biblioteca: al abrir un álbum, artista o lista, «Reproducir» y «Aleatorio» ocupan la mitad del ancho cada uno y siempre caben en una sola línea.",
+  "sizeBytes": 43196634,
+  "sha256": "5c499e93c418018d1e7109b9fe83cc901e8cb0f6ea806a6e293c20f3fcde1a3d",
   "signerSha256": "14b9bf97cefe75f91d13c9d6ce13ec4614ebd20007d1e0fd2e9b47f884bf2904",
   "minSdk": 26,
-  "publishedAt": "2026-12-03T23:22:27.194Z",
-  "apkUrl": "https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases/download/v1.6.1/RMusic-1.6.1.apk"
+  "publishedAt": "2026-12-03T23:58:28.901Z",
+  "apkUrl": "https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases/download/v1.6.2/RMusic-1.6.2.apk"
 }
