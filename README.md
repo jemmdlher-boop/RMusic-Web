@@ -9,7 +9,7 @@ Cualquiera puede descargar la APK, sin cuenta. Las APK se alojan en [GitHub Rele
 - `version.json` describe la última versión: número, notas, tamaño, SHA-256, firma y enlace de la APK.
   - El **sitio** lo lee para mostrar la versión y apuntar el botón «Descargar APK».
   - La **app** lo consulta al abrirse (`RMUSIC_UPDATE_URL` en `gradle.properties` del proyecto Android). Si hay versión nueva, muestra el aviso, descarga la APK desde el release y verifica el SHA-256 y que la firma coincida antes de instalar.
-- `img/`: ilustraciones generadas desde `art/*.html` con `scripts/render-art.ps1` (Edge sin interfaz + Pillow).
+- `img/`: ilustraciones (incluido el teléfono de la portada) generadas desde `art/*.html` con `scripts/render-art.ps1` (Edge sin interfaz + Pillow).
 
 ## Publicar una versión nueva
 

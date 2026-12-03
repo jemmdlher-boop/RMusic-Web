@@ -20,3 +20,10 @@ foreach ($job in $jobs) {
   python -c "from PIL import Image; im=Image.open(r'$png').convert('RGB').resize(($($job.out[0]),$($job.out[1])), Image.LANCZOS); im.save(r'$root\img\$($job.name).webp', quality=86, method=6); im.save(r'$root\img\$($job.name).jpg', quality=88, optimize=True, progressive=True)"
   Write-Host "img\$($job.name) listo"
 }
+
+# Teléfono de la portada: fondo transparente, se guarda como WebP y PNG con canal alfa.
+$src = 'file:///' + ((Join-Path $root 'art\phone.html') -replace '\', '/' -replace ' ', '%20')
+$png = Join-Path $tmp 'phone.png'
+& $edge --headless=new --disable-gpu --hide-scrollbars --default-background-color=00000000 --force-device-scale-factor=2 '--window-size=720,1440' "--user-data-dir=$tmp\profile" "--screenshot=$png" $src | Out-Null
+python -c "from PIL import Image; im=Image.open(r'$png').convert('RGBA').resize((900,1800), Image.LANCZOS); im.save(r'$root\img\phone.webp', quality=88, method=6); im.save(r'$root\img\phone.png', optimize=True)"
+Write-Host 'img\phone listo'

@@ -17,12 +17,24 @@ async function loadVersion() {
     setText('.js-version', v.versionName);
     setText('.js-size', formatBytes(v.sizeBytes));
     setText('.js-date', formatDate(v.publishedAt));
-    setText('.js-notes', v.notes || 'Mejoras y correcciones.');
+    renderNotes(v.notes || 'Mejoras y correcciones.');
     setText('.js-sha', v.sha256 ? `SHA-256: ${v.sha256}` : '');
     setText('.js-meta', `Versión ${v.versionName} · ${formatBytes(v.sizeBytes)} · Android 8.0 o superior`);
   } catch {
-    setText('.js-notes', 'Consulta las novedades en GitHub Releases.');
+    renderNotes('Consulta las novedades en GitHub Releases.');
   }
+}
+
+// Cada línea de las notas («• …») se muestra como un punto de la lista.
+function renderNotes(text) {
+  const lines = text.split('\n').map((line) => line.replace(/^\s*[•\-*]\s*/, '').trim()).filter(Boolean);
+  $$('.js-notes').forEach((list) => {
+    list.replaceChildren(...lines.map((line) => {
+      const item = document.createElement('li');
+      item.textContent = line;
+      return item;
+    }));
+  });
 }
 
 function setupMotion() {
