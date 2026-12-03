@@ -1,12 +1,12 @@
 {
   "packageName": "com.rmusic.player",
-  "versionCode": 7,
-  "versionName": "1.6.0",
-  "notes": "• Motor propio sin servidores: Spotify Web + YouTube, más rápido y estable; se recupera solo de cortes de red y sesiones caducadas.\n• Videoclip vertical de fondo (estilo Canvas) y modo Vídeo sin interfaz de YouTube, en la mejor calidad (hasta 1080p); doble toque para pantalla completa.\n• Inicio personalizado: elige tus artistas favoritos; «Mezcla para ti», «Tus artistas» y «Artistas que te pueden gustar».\n• Biblioteca renovada: Descargadas, Artistas, buscador, álbumes ordenados por pista, favoritos en línea, opciones de playlist.\n• Barra inferior y mini reproductor que se compactan solos.\n• Widgets: Reproduciendo, Portada y Letra (animados y redimensionables).\n• Control de la TV Roku desde el celular, también con canciones del teléfono.\n• Icono y animación de inicio nuevos; detener la música al cerrar la app (opcional).",
-  "sizeBytes": 43195822,
-  "sha256": "586b34d7944aca9a89081b1a1a402143271bcc7340f82cf6ef81c192c0d4a9b6",
+  "versionCode": 8,
+  "versionName": "1.6.1",
+  "notes": "• Más pantalla para tu música: tras unos segundos sin tocar la pantalla, la barra inferior se oculta por completo y el mini reproductor baja a su lugar.\n• Cualquier toque o deslizamiento la trae de vuelta con su animación.\n• Las actualizaciones ahora se consultan en la nueva dirección del sitio: jemmdlher-boop.github.io/RMusic.",
+  "sizeBytes": 43196135,
+  "sha256": "f3f2e6f690f5e09f2e8bf03312a9f15865b320e0555ca3f62ee411195c43058d",
   "signerSha256": "14b9bf97cefe75f91d13c9d6ce13ec4614ebd20007d1e0fd2e9b47f884bf2904",
   "minSdk": 26,
-  "publishedAt": "2026-12-03T03:54:59.420Z",
-  "apkUrl": "https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases/download/v1.6.0/RMusic-1.6.0.apk"
+  "publishedAt": "2026-12-03T23:22:27.194Z",
+  "apkUrl": "https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases/download/v1.6.1/RMusic-1.6.1.apk"
 }
